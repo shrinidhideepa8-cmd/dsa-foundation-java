@@ -1,0 +1,1048 @@
+{
+  "modules": [
+    {
+      "id": "01",
+      "name": "Mathematics & Logic",
+      "folder": "01-mathematics-and-logic",
+      "problems": [
+        {
+          "number": 1,
+          "title": "Even or Odd",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "01-mathematics-and-logic/Q001_EvenOrOdd.java"
+        },
+        {
+          "number": 2,
+          "title": "Largest of Three Numbers",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "01-mathematics-and-logic/Q002_LargestOfThreeNumbers.java"
+        },
+        {
+          "number": 3,
+          "title": "Count Digits",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "01-mathematics-and-logic/Q003_CountDigits.java"
+        },
+        {
+          "number": 4,
+          "title": "Reverse Integer",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/reverse-integer/",
+          "file": "01-mathematics-and-logic/Q004_ReverseInteger.java"
+        },
+        {
+          "number": 5,
+          "title": "Palindrome Number",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/palindrome-number/",
+          "file": "01-mathematics-and-logic/Q005_PalindromeNumber.java"
+        },
+        {
+          "number": 6,
+          "title": "Sum of Digits",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "01-mathematics-and-logic/Q006_SumOfDigits.java"
+        },
+        {
+          "number": 7,
+          "title": "Prime Number Check",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "01-mathematics-and-logic/Q007_PrimeNumberCheck.java"
+        },
+        {
+          "number": 8,
+          "title": "Count Primes up to N",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/count-primes/",
+          "file": "01-mathematics-and-logic/Q008_CountPrimesUpToN.java"
+        },
+        {
+          "number": 9,
+          "title": "GCD and LCM",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "01-mathematics-and-logic/Q009_GCDAndLCM.java"
+        },
+        {
+          "number": 10,
+          "title": "Armstrong Number",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "01-mathematics-and-logic/Q010_ArmstrongNumber.java"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "name": "Array Fundamentals",
+      "folder": "02-array-fundamentals",
+      "problems": [
+        {
+          "number": 11,
+          "title": "Largest Element in an Array",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "02-array-fundamentals/Q011_LargestElementInAnArray.java"
+        },
+        {
+          "number": 12,
+          "title": "Smallest Element in an Array",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "02-array-fundamentals/Q012_SmallestElementInAnArray.java"
+        },
+        {
+          "number": 13,
+          "title": "Array Sum and Average",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "02-array-fundamentals/Q013_ArraySumAndAverage.java"
+        },
+        {
+          "number": 14,
+          "title": "Second Largest Element",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "02-array-fundamentals/Q014_SecondLargestElement.java"
+        },
+        {
+          "number": 15,
+          "title": "Reverse an Array",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/reverse-string/",
+          "file": "02-array-fundamentals/Q015_ReverseAnArray.java"
+        },
+        {
+          "number": 16,
+          "title": "Count Even and Odd Numbers",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "02-array-fundamentals/Q016_CountEvenAndOddNumbers.java"
+        },
+        {
+          "number": 17,
+          "title": "Check if Array Is Sorted",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "02-array-fundamentals/Q017_CheckIfArrayIsSorted.java"
+        },
+        {
+          "number": 18,
+          "title": "Frequency of a Target",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "02-array-fundamentals/Q018_FrequencyOfATarget.java"
+        },
+        {
+          "number": 19,
+          "title": "Remove Duplicates from Sorted Array",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
+          "file": "02-array-fundamentals/Q019_RemoveDuplicatesFromSortedArray.java"
+        },
+        {
+          "number": 20,
+          "title": "Move Zeroes",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/move-zeroes/",
+          "file": "02-array-fundamentals/Q020_MoveZeroes.java"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "name": "Array Problem-Solving",
+      "folder": "03-array-problem-solving",
+      "problems": [
+        {
+          "number": 21,
+          "title": "Left Rotate Array by One",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "03-array-problem-solving/Q021_LeftRotateArrayByOne.java"
+        },
+        {
+          "number": 22,
+          "title": "Right Rotate Array by One",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "03-array-problem-solving/Q022_RightRotateArrayByOne.java"
+        },
+        {
+          "number": 23,
+          "title": "Rotate Array by K",
+          "difficulty": "Medium",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/rotate-array/",
+          "file": "03-array-problem-solving/Q023_RotateArrayByK.java"
+        },
+        {
+          "number": 24,
+          "title": "Missing Number",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/missing-number/",
+          "file": "03-array-problem-solving/Q024_MissingNumber.java"
+        },
+        {
+          "number": 25,
+          "title": "Single Number",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/single-number/",
+          "file": "03-array-problem-solving/Q025_SingleNumber.java"
+        },
+        {
+          "number": 26,
+          "title": "Best Time to Buy and Sell Stock",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+          "file": "03-array-problem-solving/Q026_BestTimeToBuyAndSellStock.java"
+        },
+        {
+          "number": 27,
+          "title": "Maximum Subarray",
+          "difficulty": "Medium",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/maximum-subarray/",
+          "file": "03-array-problem-solving/Q027_MaximumSubarray.java"
+        },
+        {
+          "number": 28,
+          "title": "Union of Two Sorted Arrays",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "03-array-problem-solving/Q028_UnionOfTwoSortedArrays.java"
+        },
+        {
+          "number": 29,
+          "title": "Intersection of Two Arrays",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/intersection-of-two-arrays/",
+          "file": "03-array-problem-solving/Q029_IntersectionOfTwoArrays.java"
+        },
+        {
+          "number": 30,
+          "title": "Majority Element",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/majority-element/",
+          "file": "03-array-problem-solving/Q030_MajorityElement.java"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "name": "Strings",
+      "folder": "04-strings",
+      "problems": [
+        {
+          "number": 31,
+          "title": "Reverse String",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/reverse-string/",
+          "file": "04-strings/Q031_ReverseString.java"
+        },
+        {
+          "number": 32,
+          "title": "Valid Palindrome",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/valid-palindrome/",
+          "file": "04-strings/Q032_ValidPalindrome.java"
+        },
+        {
+          "number": 33,
+          "title": "Count Vowels, Consonants, Digits and Spaces",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "04-strings/Q033_CountVowelsConsonantsDigitsAndSpaces.java"
+        },
+        {
+          "number": 34,
+          "title": "Character Frequency",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "04-strings/Q034_CharacterFrequency.java"
+        },
+        {
+          "number": 35,
+          "title": "First Unique Character",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/first-unique-character-in-a-string/",
+          "file": "04-strings/Q035_FirstUniqueCharacter.java"
+        },
+        {
+          "number": 36,
+          "title": "Remove All Spaces",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "04-strings/Q036_RemoveAllSpaces.java"
+        },
+        {
+          "number": 37,
+          "title": "To Uppercase",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "04-strings/Q037_ToUppercase.java"
+        },
+        {
+          "number": 38,
+          "title": "Valid Anagram",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/valid-anagram/",
+          "file": "04-strings/Q038_ValidAnagram.java"
+        },
+        {
+          "number": 39,
+          "title": "Reverse Words in a String",
+          "difficulty": "Medium",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/reverse-words-in-a-string/",
+          "file": "04-strings/Q039_ReverseWordsInAString.java"
+        },
+        {
+          "number": 40,
+          "title": "Longest Word in a Sentence",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "04-strings/Q040_LongestWordInASentence.java"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "name": "Sorting",
+      "folder": "05-sorting",
+      "problems": [
+        {
+          "number": 41,
+          "title": "Bubble Sort",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "05-sorting/Q041_BubbleSort.java"
+        },
+        {
+          "number": 42,
+          "title": "Selection Sort",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "05-sorting/Q042_SelectionSort.java"
+        },
+        {
+          "number": 43,
+          "title": "Insertion Sort",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "05-sorting/Q043_InsertionSort.java"
+        },
+        {
+          "number": 44,
+          "title": "Merge Sort",
+          "difficulty": "Medium",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "05-sorting/Q044_MergeSort.java"
+        },
+        {
+          "number": 45,
+          "title": "Quick Sort",
+          "difficulty": "Medium",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "05-sorting/Q045_QuickSort.java"
+        },
+        {
+          "number": 46,
+          "title": "Sort Array of 0s and 1s",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "05-sorting/Q046_SortArrayOf0sAnd1s.java"
+        },
+        {
+          "number": 47,
+          "title": "Sort Colors",
+          "difficulty": "Medium",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/sort-colors/",
+          "file": "05-sorting/Q047_SortColors.java"
+        },
+        {
+          "number": 48,
+          "title": "Kth Smallest Element",
+          "difficulty": "Medium",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/",
+          "file": "05-sorting/Q048_KthSmallestElement.java"
+        },
+        {
+          "number": 49,
+          "title": "Merge Sorted Array",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/merge-sorted-array/",
+          "file": "05-sorting/Q049_MergeSortedArray.java"
+        },
+        {
+          "number": 50,
+          "title": "Minimum Swaps to Sort",
+          "difficulty": "Medium",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "05-sorting/Q050_MinimumSwapsToSort.java"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "name": "Searching",
+      "folder": "06-searching",
+      "problems": [
+        {
+          "number": 51,
+          "title": "Linear Search",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/search-insert-position/",
+          "file": "06-searching/Q051_LinearSearch.java"
+        },
+        {
+          "number": 52,
+          "title": "Binary Search",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/binary-search/",
+          "file": "06-searching/Q052_BinarySearch.java"
+        },
+        {
+          "number": 53,
+          "title": "First Occurrence in Sorted Array",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/",
+          "file": "06-searching/Q053_FirstOccurrenceInSortedArray.java"
+        },
+        {
+          "number": 54,
+          "title": "Last Occurrence in Sorted Array",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/",
+          "file": "06-searching/Q054_LastOccurrenceInSortedArray.java"
+        },
+        {
+          "number": 55,
+          "title": "Count Occurrences in Sorted Array",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/",
+          "file": "06-searching/Q055_CountOccurrencesInSortedArray.java"
+        },
+        {
+          "number": 56,
+          "title": "Search Insert Position",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/search-insert-position/",
+          "file": "06-searching/Q056_SearchInsertPosition.java"
+        },
+        {
+          "number": 57,
+          "title": "Sqrt(x)",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/sqrtx/",
+          "file": "06-searching/Q057_SqrtX.java"
+        },
+        {
+          "number": 58,
+          "title": "Search in Rotated Sorted Array",
+          "difficulty": "Medium",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+          "file": "06-searching/Q058_SearchInRotatedSortedArray.java"
+        },
+        {
+          "number": 59,
+          "title": "Find Peak Element",
+          "difficulty": "Medium",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/find-peak-element/",
+          "file": "06-searching/Q059_FindPeakElement.java"
+        },
+        {
+          "number": 60,
+          "title": "Find Minimum in Rotated Sorted Array",
+          "difficulty": "Medium",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
+          "file": "06-searching/Q060_FindMinimumInRotatedSortedArray.java"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "name": "Hashing & Frequency",
+      "folder": "07-hashing-and-frequency",
+      "problems": [
+        {
+          "number": 61,
+          "title": "Frequency of Array Elements",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/top-k-frequent-elements/",
+          "file": "07-hashing-and-frequency/Q061_FrequencyOfArrayElements.java"
+        },
+        {
+          "number": 62,
+          "title": "First Repeating Element",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "07-hashing-and-frequency/Q062_FirstRepeatingElement.java"
+        },
+        {
+          "number": 63,
+          "title": "First Non-Repeating Element",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "07-hashing-and-frequency/Q063_FirstNonRepeatingElement.java"
+        },
+        {
+          "number": 64,
+          "title": "Find Duplicates",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/find-all-duplicates-in-an-array/",
+          "file": "07-hashing-and-frequency/Q064_FindDuplicates.java"
+        },
+        {
+          "number": 65,
+          "title": "Intersection Using HashSet",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "07-hashing-and-frequency/Q065_IntersectionUsingHashSet.java"
+        },
+        {
+          "number": 66,
+          "title": "Check if Two Arrays Are Equal",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/check-if-n-and-its-double-exist/",
+          "file": "07-hashing-and-frequency/Q066_CheckIfTwoArraysAreEqual.java"
+        },
+        {
+          "number": 67,
+          "title": "Two Sum",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/two-sum/",
+          "file": "07-hashing-and-frequency/Q067_TwoSum.java"
+        },
+        {
+          "number": 68,
+          "title": "Longest Consecutive Sequence",
+          "difficulty": "Medium",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/longest-consecutive-sequence/",
+          "file": "07-hashing-and-frequency/Q068_LongestConsecutiveSequence.java"
+        },
+        {
+          "number": 69,
+          "title": "Subarray Sum Equals K",
+          "difficulty": "Medium",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/subarray-sum-equals-k/",
+          "file": "07-hashing-and-frequency/Q069_SubarraySumEqualsK.java"
+        },
+        {
+          "number": 70,
+          "title": "Top Frequent Element",
+          "difficulty": "Medium",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/top-k-frequent-elements/",
+          "file": "07-hashing-and-frequency/Q070_TopFrequentElement.java"
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "name": "Two Pointers & Sliding Window",
+      "folder": "08-two-pointers-and-sliding-window",
+      "problems": [
+        {
+          "number": 71,
+          "title": "Two Sum II - Input Array Is Sorted",
+          "difficulty": "Medium",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+          "file": "08-two-pointers-and-sliding-window/Q071_TwoSumIIInputArrayIsSorted.java"
+        },
+        {
+          "number": 72,
+          "title": "Remove Duplicates Using Two Pointers",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
+          "file": "08-two-pointers-and-sliding-window/Q072_RemoveDuplicatesUsingTwoPointers.java"
+        },
+        {
+          "number": 73,
+          "title": "Valid Palindrome Using Two Pointers",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "08-two-pointers-and-sliding-window/Q073_ValidPalindromeUsingTwoPointers.java"
+        },
+        {
+          "number": 74,
+          "title": "Reverse Array Using Two Pointers",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "08-two-pointers-and-sliding-window/Q074_ReverseArrayUsingTwoPointers.java"
+        },
+        {
+          "number": 75,
+          "title": "All Pairs with Target Sum",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "08-two-pointers-and-sliding-window/Q075_AllPairsWithTargetSum.java"
+        },
+        {
+          "number": 76,
+          "title": "Maximum Sum Subarray of Size K",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/maximum-average-subarray-i/",
+          "file": "08-two-pointers-and-sliding-window/Q076_MaximumSumSubarrayOfSizeK.java"
+        },
+        {
+          "number": 77,
+          "title": "Average of Subarrays of Size K",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/maximum-average-subarray-i/",
+          "file": "08-two-pointers-and-sliding-window/Q077_AverageOfSubarraysOfSizeK.java"
+        },
+        {
+          "number": 78,
+          "title": "Longest Substring Without Repeating Characters",
+          "difficulty": "Medium",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+          "file": "08-two-pointers-and-sliding-window/Q078_LongestSubstringWithoutRepeatingCharacters.java"
+        },
+        {
+          "number": 79,
+          "title": "Minimum Size Subarray Sum",
+          "difficulty": "Medium",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/minimum-size-subarray-sum/",
+          "file": "08-two-pointers-and-sliding-window/Q079_MinimumSizeSubarraySum.java"
+        },
+        {
+          "number": 80,
+          "title": "Max Consecutive Ones with One Flip",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/max-consecutive-ones-iii/",
+          "file": "08-two-pointers-and-sliding-window/Q080_MaxConsecutiveOnesWithOneFlip.java"
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "name": "Recursion & Backtracking",
+      "folder": "09-recursion-and-backtracking",
+      "problems": [
+        {
+          "number": 81,
+          "title": "Print 1 to N Recursively",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "09-recursion-and-backtracking/Q081_Print1ToNRecursively.java"
+        },
+        {
+          "number": 82,
+          "title": "Print N to 1 Recursively",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "09-recursion-and-backtracking/Q082_PrintNTo1Recursively.java"
+        },
+        {
+          "number": 83,
+          "title": "Sum of First N Natural Numbers",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "09-recursion-and-backtracking/Q083_SumOfFirstNNaturalNumbers.java"
+        },
+        {
+          "number": 84,
+          "title": "Factorial Using Recursion",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/factorial-trailing-zeroes/",
+          "file": "09-recursion-and-backtracking/Q084_FactorialUsingRecursion.java"
+        },
+        {
+          "number": 85,
+          "title": "Fibonacci Number",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/fibonacci-number/",
+          "file": "09-recursion-and-backtracking/Q085_FibonacciNumber.java"
+        },
+        {
+          "number": 86,
+          "title": "Reverse String Recursively",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "09-recursion-and-backtracking/Q086_ReverseStringRecursively.java"
+        },
+        {
+          "number": 87,
+          "title": "Recursive Palindrome Check",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "09-recursion-and-backtracking/Q087_RecursivePalindromeCheck.java"
+        },
+        {
+          "number": 88,
+          "title": "Array Sum Using Recursion",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "09-recursion-and-backtracking/Q088_ArraySumUsingRecursion.java"
+        },
+        {
+          "number": 89,
+          "title": "Subsets",
+          "difficulty": "Medium",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/subsets/",
+          "file": "09-recursion-and-backtracking/Q089_Subsets.java"
+        },
+        {
+          "number": 90,
+          "title": "Permutations",
+          "difficulty": "Medium",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/permutations/",
+          "file": "09-recursion-and-backtracking/Q090_Permutations.java"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "name": "Linked Lists",
+      "folder": "10-linked-lists",
+      "problems": [
+        {
+          "number": 91,
+          "title": "Build and Traverse a Linked List",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "10-linked-lists/Q091_BuildAndTraverseALinkedList.java"
+        },
+        {
+          "number": 92,
+          "title": "Insert at Head",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "10-linked-lists/Q092_InsertAtHead.java"
+        },
+        {
+          "number": 93,
+          "title": "Insert at Tail",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "10-linked-lists/Q093_InsertAtTail.java"
+        },
+        {
+          "number": 94,
+          "title": "Delete Node by Value",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "10-linked-lists/Q094_DeleteNodeByValue.java"
+        },
+        {
+          "number": 95,
+          "title": "Search in Linked List",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "10-linked-lists/Q095_SearchInLinkedList.java"
+        },
+        {
+          "number": 96,
+          "title": "Length of Linked List",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "10-linked-lists/Q096_LengthOfLinkedList.java"
+        },
+        {
+          "number": 97,
+          "title": "Reverse Linked List",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/reverse-linked-list/",
+          "file": "10-linked-lists/Q097_ReverseLinkedList.java"
+        },
+        {
+          "number": 98,
+          "title": "Middle of the Linked List",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/middle-of-the-linked-list/",
+          "file": "10-linked-lists/Q098_MiddleOfTheLinkedList.java"
+        },
+        {
+          "number": 99,
+          "title": "Linked List Cycle",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/linked-list-cycle/",
+          "file": "10-linked-lists/Q099_LinkedListCycle.java"
+        },
+        {
+          "number": 100,
+          "title": "Merge Two Sorted Lists",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/merge-two-sorted-lists/",
+          "file": "10-linked-lists/Q100_MergeTwoSortedLists.java"
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "name": "Stacks & Queues",
+      "folder": "11-stacks-and-queues",
+      "problems": [
+        {
+          "number": 101,
+          "title": "Implement Stack Using Array",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "11-stacks-and-queues/Q101_ImplementStackUsingArray.java"
+        },
+        {
+          "number": 102,
+          "title": "Implement Queue Using Array",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "11-stacks-and-queues/Q102_ImplementQueueUsingArray.java"
+        },
+        {
+          "number": 103,
+          "title": "Stack Using Linked List",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "11-stacks-and-queues/Q103_StackUsingLinkedList.java"
+        },
+        {
+          "number": 104,
+          "title": "Queue Using Linked List",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "11-stacks-and-queues/Q104_QueueUsingLinkedList.java"
+        },
+        {
+          "number": 105,
+          "title": "Reverse String Using Stack",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "11-stacks-and-queues/Q105_ReverseStringUsingStack.java"
+        },
+        {
+          "number": 106,
+          "title": "Valid Parentheses",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/valid-parentheses/",
+          "file": "11-stacks-and-queues/Q106_ValidParentheses.java"
+        },
+        {
+          "number": 107,
+          "title": "Implement Queue Using Stacks",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/implement-queue-using-stacks/",
+          "file": "11-stacks-and-queues/Q107_ImplementQueueUsingStacks.java"
+        },
+        {
+          "number": 108,
+          "title": "Implement Stack Using Queues",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/implement-stack-using-queues/",
+          "file": "11-stacks-and-queues/Q108_ImplementStackUsingQueues.java"
+        },
+        {
+          "number": 109,
+          "title": "Next Greater Element",
+          "difficulty": "Medium",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/next-greater-element-i/",
+          "file": "11-stacks-and-queues/Q109_NextGreaterElement.java"
+        },
+        {
+          "number": 110,
+          "title": "Min Stack",
+          "difficulty": "Medium",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/min-stack/",
+          "file": "11-stacks-and-queues/Q110_MinStack.java"
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "name": "Binary Trees",
+      "folder": "12-binary-trees",
+      "problems": [
+        {
+          "number": 111,
+          "title": "Build a Binary Tree",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "12-binary-trees/Q111_BuildABinaryTree.java"
+        },
+        {
+          "number": 112,
+          "title": "Binary Tree Inorder Traversal",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/binary-tree-inorder-traversal/",
+          "file": "12-binary-trees/Q112_BinaryTreeInorderTraversal.java"
+        },
+        {
+          "number": 113,
+          "title": "Binary Tree Preorder Traversal",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/binary-tree-preorder-traversal/",
+          "file": "12-binary-trees/Q113_BinaryTreePreorderTraversal.java"
+        },
+        {
+          "number": 114,
+          "title": "Binary Tree Postorder Traversal",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/binary-tree-postorder-traversal/",
+          "file": "12-binary-trees/Q114_BinaryTreePostorderTraversal.java"
+        },
+        {
+          "number": 115,
+          "title": "Binary Tree Level Order Traversal",
+          "difficulty": "Medium",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
+          "file": "12-binary-trees/Q115_BinaryTreeLevelOrderTraversal.java"
+        },
+        {
+          "number": 116,
+          "title": "Maximum Depth of Binary Tree",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
+          "file": "12-binary-trees/Q116_MaximumDepthOfBinaryTree.java"
+        },
+        {
+          "number": 117,
+          "title": "Count Nodes in Binary Tree",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/count-complete-tree-nodes/",
+          "file": "12-binary-trees/Q117_CountNodesInBinaryTree.java"
+        },
+        {
+          "number": 118,
+          "title": "Count Leaf Nodes",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "12-binary-trees/Q118_CountLeafNodes.java"
+        },
+        {
+          "number": 119,
+          "title": "Search in Binary Tree",
+          "difficulty": "Easy",
+          "type": "CUSTOM",
+          "link": null,
+          "file": "12-binary-trees/Q119_SearchInBinaryTree.java"
+        },
+        {
+          "number": 120,
+          "title": "Same Tree",
+          "difficulty": "Easy",
+          "type": "LEETCODE",
+          "link": "https://leetcode.com/problems/same-tree/",
+          "file": "12-binary-trees/Q120_SameTree.java"
+        }
+      ]
+    }
+  ]
+}
