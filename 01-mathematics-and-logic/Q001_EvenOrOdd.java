@@ -16,12 +16,19 @@
  * Approach / notes:
  *
  */
+import java.util.Scanner;
+
 public class Q001_EvenOrOdd {
 
-    // Write your solution here
-
+    static String evenOrOdd(int n) {
+        return (n % 2 == 0) ? "Even" : "Odd";
+    }
 
     public static void main(String[] args) {
-        // Test your solution, including edge cases
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter a number: ");
+        int n = sc.nextInt();
+        System.out.println(evenOrOdd(n));
+        sc.close();
     }
 }
