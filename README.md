@@ -11,16 +11,16 @@ from a module after solving at least 8 of its 10 problems on my own.
 ## Progress
 
 <!-- PROGRESS:START -->
-![Progress](https://img.shields.io/badge/solved-0%2F120-orange?style=for-the-badge)
+![Progress](https://img.shields.io/badge/solved-1%2F120-orange?style=for-the-badge)
 
 ```
-Overall  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  0/120  (0%)
+Overall  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  1/120  (1%)
 ```
-✅ solved · 🔁 solved, revisit later (0) · ⬜ not yet — _last updated 2026-12-11 06:11 UTC_
+✅ solved · 🔁 solved, revisit later (0) · ⬜ not yet — _last updated 2026-12-12 04:00 UTC_
 
 | # | Module | Progress | Solved | % |
 |---:|---|---|:---:|---|
-| 01 | Mathematics & Logic | `░░░░░░░░░░` | 0/10 | 0%  |
+| 01 | Mathematics & Logic | `█░░░░░░░░░` | 1/10 | 10%  |
 | 02 | Array Fundamentals | `░░░░░░░░░░` | 0/10 | 0%  |
 | 03 | Array Problem-Solving | `░░░░░░░░░░` | 0/10 | 0%  |
 | 04 | Strings | `░░░░░░░░░░` | 0/10 | 0%  |
@@ -35,12 +35,12 @@ Overall  ░░░░░░░░░░░░░░░░░░░░░░░�
 
 ## Problems
 
-<details>
-<summary><b>01. Mathematics & Logic</b> — 0/10</summary>
+<details open>
+<summary><b>01. Mathematics & Logic</b> — 1/10</summary>
 
 | # | Problem | Level | Practice | Solution | Status |
 |---:|---|---|---|---|:---:|
-| 1 | Even or Odd | Easy | Custom | [Java](01-mathematics-and-logic/Q001_EvenOrOdd.java) | ⬜ |
+| 1 | Even or Odd | Easy | Custom | [Java](01-mathematics-and-logic/Q001_EvenOrOdd.java) | ✅ |
 | 2 | Largest of Three Numbers | Easy | Custom | [Java](01-mathematics-and-logic/Q002_LargestOfThreeNumbers.java) | ⬜ |
 | 3 | Count Digits | Easy | Custom | [Java](01-mathematics-and-logic/Q003_CountDigits.java) | ⬜ |
 | 4 | Reverse Integer | Easy | [LeetCode](https://leetcode.com/problems/reverse-integer/) | [Java](01-mathematics-and-logic/Q004_ReverseInteger.java) | ⬜ |
