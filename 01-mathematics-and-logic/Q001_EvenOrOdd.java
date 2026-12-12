@@ -6,15 +6,19 @@
  * Problem:
  *   Given an integer n, return whether it is even or odd.
  *
- * Status: TODO
+ * Status: DONE
  *   (change to DONE once you've solved it yourself, or REVISIT if you
  *    want to come back to it; your README updates when you push)
  *
- * Time Complexity:  O(?)
- * Space Complexity: O(?)
+ * Time Complexity:  O(1)
+ * Space Complexity: O(1)
  *
  * Approach / notes:
- *
+ *   Used the modulo operator. If n % 2 == 0 the number is even,
+ *   otherwise it is odd. This is a single check, so the time does not
+ *   depend on the size of n. Works for negative numbers too, since
+ *   -3 % 2 gives -1 (not 1), which is still not 0, so it correctly
+ *   returns "Odd".
  */
 import java.util.Scanner;
 
